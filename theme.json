@@ -1,0 +1,43 @@
+{
+  "id": "Dovra",
+  "name": "Dovra",
+  "version": "5.1.0",
+  "author": "Zonely",
+  "description": "Fit headlines, thumbnail images and recent player activity into a warm, compact layout for busy communities.",
+  "localizedDescriptions": {
+    "tr_TR": "Ferah bir tema.",
+    "cs_CZ": "Vzdušný motiv.",
+    "de_DE": "Ein luftiges Theme.",
+    "en_US": "Fit headlines, thumbnail images and recent player activity into a warm, compact layout for busy communities.",
+    "es_ES": "Un tema fresco.",
+    "fr_FR": "Un thème aéré.",
+    "hi_IN": "एक ताज़गीभरी थीम।",
+    "hu_HU": "Egy légies téma.",
+    "it_IT": "Un tema arioso.",
+    "ja_JP": "すっきりとしたテーマ。",
+    "nb_NO": "Et luftig tema.",
+    "nl_NL": "Een luchtig thema.",
+    "pl_PL": "Lekki, przestronny motyw.",
+    "pt_BR": "Um tema leve e arejado.",
+    "ro_RO": "O temă aerisită.",
+    "ru_RU": "Лёгкая и просторная тема.",
+    "sv_SE": "Ett luftigt tema.",
+    "vi_VN": "Một giao diện thoáng đãng.",
+    "zh_CN": "一款清爽的主题。"
+  },
+  "public": true,
+  "supports": {
+    "light": true,
+    "dark": true
+  },
+  "previewLight": "/Files/Src/Views/Themes/Dovra/Assets/img/preview-light.png",
+  "previewDark": "/Files/Src/Views/Themes/Dovra/Assets/img/preview-dark.png",
+  "category": "game",
+  "extends": "",
+  "base": false,
+  "role": "theme",
+  "storageMode": "standalone",
+  "assetMode": "php-static",
+  "interiorFramework": "bootstrap",
+  "previewAccent": "#91306a"
+}
