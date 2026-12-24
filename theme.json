@@ -1,7 +1,7 @@
 {
   "id": "Dovra",
   "name": "Dovra",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Fit headlines, thumbnail images and recent player activity into a warm, compact layout for busy communities.",
   "localizedDescriptions": {
@@ -30,8 +30,8 @@
     "light": true,
     "dark": true
   },
-  "previewLight": "/Files/Src/Views/Themes/Dovra/Assets/img/preview-light.png",
-  "previewDark": "/Files/Src/Views/Themes/Dovra/Assets/img/preview-dark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "category": "game",
   "extends": "",
   "base": false,

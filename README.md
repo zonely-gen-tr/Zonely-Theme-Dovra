@@ -2,11 +2,15 @@
 
 Fit headlines, thumbnail images and recent player activity into a warm, compact layout for busy communities.
 
-[Download Dovra 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Dovra/releases/download/v5.1.0/Zonely-Dovra-5.1.0-6514dc8683aa0c4a.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Dovra/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Dovra 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Dovra/releases/download/v5.1.1/Zonely-Dovra-5.1.1-125b2927888a049a.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Dovra/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Dovra in light mode](preview/light.webp) | ![Dovra in dark mode](preview/dark.webp) |
+| ![Dovra in light mode](showcase/Dovra-light.webp) | ![Dovra in dark mode](showcase/Dovra-dark.webp) |
+
+[Open the full light preview](showcase/Dovra-light.webp) · [Open the full dark preview](showcase/Dovra-dark.webp)
 
 ## Use Dovra
 
